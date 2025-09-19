@@ -68,7 +68,7 @@ export const Education: React.FC = () => {
               <BookOpen className="w-12 h-12 text-neon-purple" />
             </div>
             <div className="absolute inset-0 rounded-full bg-neon-purple/20 animate-pulse" />
-            <div className="text-center mt-4 text-neon-purple font-semibold">RGUKT Basar</div>
+            <div className="text-center mt-4 text-neon-purple font-semibold">RGUKT R K VALLEY</div>
           </div>
         </div>
 
